@@ -1,8 +1,8 @@
 {
   "organization": "maktabah-maftoohah",
   "organization_title": "Maktabah Maftoohah (المكتبة المفتوحة)",
-  "total_works": 46,
-  "updated_at": "2026-11-08T00:00:00Z",
+  "total_works": 49,
+  "updated_at": "2026-12-05T00:00:00Z",
   "works": [
     {
       "id": "al-quran",
@@ -184,7 +184,7 @@
       "title_ar": "سنن ابن ماجه",
       "author": "Imam Ibn Majah Muhammad ibn Yazid al-Qazwini (209–273 AH)",
       "visibility": "public",
-      "status": "planned",
+      "status": "active",
       "priority": 6,
       "category": "hadith",
       "collection": "kutub-as-sittah",
@@ -193,8 +193,9 @@
       "local_path": "../sunan-ibn-majah",
       "live_url": "https://maktabah-maftoohah.github.io/sunan-ibn-majah/",
       "metrics": {
-        "estimated_hadiths": 4341,
-        "books": 37
+        "total_hadiths": 4343,
+        "books": 38,
+        "default_numbering": "abdul_baqi"
       }
     },
     {
@@ -735,6 +736,35 @@
       }
     },
     {
+      "id": "rijal-al-hadith",
+      "name": "rijal-al-hadith",
+      "title": "Maktabah Maftoohah — Rijal al-Hadith (Ensiklopedia Perawi Hadith)",
+      "title_ar": "موسوعة رجال الحديث ورواته — الجرح والتعديل",
+      "author": "Maktabah Maftoohah Scholarly Editorial Board",
+      "visibility": "public",
+      "status": "in-development",
+      "priority": 32,
+      "category": "rijal",
+      "collection": "encyclopedia-rijal",
+      "description": "Comprehensive zero-build encyclopedia of all Hadith narrators across canonical collections with 7-tier Jarh wa Ta'dil reliability, scholar citations, and cross-repo linkage.",
+      "github_url": "https://github.com/maktabah-maftoohah/rijal-al-hadith",
+      "local_path": "../rijal-al-hadith",
+      "live_url": "https://maktabah-maftoohah.github.io/rijal-al-hadith/",
+      "features": [
+        "narrator-profiles",
+        "jarh-wa-tadil",
+        "reliability-badges",
+        "crossref-linking",
+        "smart-arabic-search",
+        "rumuz-al-kutub",
+        "offline-pwa"
+      ],
+      "metrics": {
+        "estimated_narrators": 15000,
+        "canonical_books_covered": 9
+      }
+    },
+    {
       "id": "tahdhib-al-kamal",
       "name": "tahdhib-al-kamal",
       "title": "Maktabah Maftoohah — Tahdhib al-Kamal & Taqrib al-Tahdhib",
@@ -976,6 +1006,63 @@
         "day-count-calculator",
         "pwa-offline"
       ]
+    },
+    {
+      "id": "al-durar-al-saniyyah",
+      "name": "al-durar-al-saniyyah",
+      "title": "Maktabah Maftoohah — Al-Durar al-Saniyyah fi al-Ajwibah al-Najdiyyah",
+      "title_ar": "الدرر السنية في الأجوبة النجدية",
+      "author": "Shaykh 'Abd al-Rahman ibn Muhammad ibn Qasim al-Najdi (1312–1392 AH)",
+      "visibility": "public",
+      "status": "in-development",
+      "priority": 44,
+      "category": "fatawa",
+      "collection": "fatawa-najdiyyah",
+      "description": "Zero-build, offline-first digital reader for the 16-volume encyclopedic collection of treatises, fatwas, and legal answers of Najdi scholars.",
+      "github_url": "https://github.com/maktabah-maftoohah/al-durar-al-saniyyah",
+      "local_path": "../al-durar-al-saniyyah",
+      "live_url": "https://maktabah-maftoohah.github.io/al-durar-al-saniyyah/",
+      "features": [
+        "zero-build",
+        "pwa",
+        "dual-language",
+        "treatise-browser",
+        "offline-first"
+      ],
+      "metrics": {
+        "volumes": 16,
+        "focus": "Aqidah, Hanbali Fiqh, Rasa'il & Fatawa"
+      }
+    },
+    {
+      "id": "najm-al-muhtadi",
+      "name": "najm-al-muhtadi",
+      "title": "Maktabah Maftoohah — Najm al-Muhtadi wa Rajm al-Mu'tadi",
+      "title_ar": "نجم المهتدي ورجم المعتدي",
+      "author": "Imam Fakhruddin Ibn al-Mu'allim al-Qurashi al-Dimashqi al-Shafi'i (660–725 AH)",
+      "visibility": "public",
+      "status": "active",
+      "priority": 45,
+      "category": "aqidah",
+      "collection": "aqidah-kalam",
+      "description": "Zero-build, offline-first digital reader for the 2-volume classical treatise on Sunni theology (Aqidah & Kalam), ta'wil, generations of Ash'ari scholars, and juristic verdicts (16 chapters, 1,092 digitized pages, including key citation p. 551 / Vol. 2 p. 429).",
+      "github_url": "https://github.com/maktabah-maftoohah/najm-al-muhtadi",
+      "local_path": "../najm-al-muhtadi",
+      "live_url": "https://maktabah-maftoohah.github.io/najm-al-muhtadi/",
+      "features": [
+        "zero-build",
+        "pwa",
+        "dual-language",
+        "full-text-search",
+        "chapter-reader",
+        "offline-first"
+      ],
+      "metrics": {
+        "volumes": 2,
+        "chapters": 17,
+        "digitized_pages": 1092,
+        "focus": "Aqidah, Kalam, Ta'wil, Tabaqat & Fatawa"
+      }
     }
   ]
 }

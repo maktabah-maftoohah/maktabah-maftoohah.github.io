@@ -62,6 +62,7 @@ Sitemap: https://maktabah-maftoohah.github.io/tafsir-al-tabari/sitemap.xml
 Sitemap: https://maktabah-maftoohah.github.io/tafsir-ibn-kathir/sitemap.xml
 Sitemap: https://maktabah-maftoohah.github.io/tafsir-al-qurtubi/sitemap.xml
 Sitemap: https://maktabah-maftoohah.github.io/tafsir-al-baghawi/sitemap.xml
+Sitemap: https://maktabah-maftoohah.github.io/rijal-al-hadith/sitemap.xml
 Sitemap: https://maktabah-maftoohah.github.io/tahdhib-al-kamal/sitemap.xml
 Sitemap: https://maktabah-maftoohah.github.io/siyar-alam-al-nubala/sitemap.xml
 Sitemap: https://maktabah-maftoohah.github.io/al-isabah-ibn-hajar/sitemap.xml
@@ -74,6 +75,8 @@ Sitemap: https://maktabah-maftoohah.github.io/hisn-al-muslim/sitemap.xml
 Sitemap: https://maktabah-maftoohah.github.io/sirah-ibn-hisham/sitemap.xml
 Sitemap: https://maktabah-maftoohah.github.io/zad-al-maad-ibn-al-qayyim/sitemap.xml
 Sitemap: https://maktabah-maftoohah.github.io/prophetic-timeline/sitemap.xml
+Sitemap: https://maktabah-maftoohah.github.io/al-durar-al-saniyyah/sitemap.xml
+Sitemap: https://maktabah-maftoohah.github.io/najm-al-muhtadi/sitemap.xml
 
 # AI & Large Language Model Discovery Reference (https://llmstxt.org/)
 llms.txt: https://maktabah-maftoohah.github.io/llms.txt
