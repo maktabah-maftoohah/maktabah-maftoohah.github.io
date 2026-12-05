@@ -1045,7 +1045,7 @@
       "priority": 45,
       "category": "aqidah",
       "collection": "aqidah-kalam",
-      "description": "Zero-build, offline-first digital reader for the 2-volume classical treatise on Sunni theology (Aqidah & Kalam), ta'wil, generations of Ash'ari scholars, and juristic verdicts (16 chapters, 1,092 digitized pages, including key citation p. 551 / Vol. 2 p. 429).",
+      "description": "Zero-build, offline-first digital reader for the 2-volume classical treatise on Sunni theology (Aqidah & Kalam), ta'wil, generations of Ash'ari scholars, and juristic verdicts (16 chapters, 1,092 digitized pages with integrated Archive.org scan viewer, including key citation p. 551 / Dar al-Taqwa 2019 Vol. 2 p. 430).",
       "github_url": "https://github.com/maktabah-maftoohah/najm-al-muhtadi",
       "local_path": "../najm-al-muhtadi",
       "live_url": "https://maktabah-maftoohah.github.io/najm-al-muhtadi/",
