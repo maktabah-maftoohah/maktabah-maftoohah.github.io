@@ -1,7 +1,7 @@
 {
   "organization": "maktabah-maftoohah",
   "organization_title": "Maktabah Maftoohah (المكتبة المفتوحة)",
-  "total_works": 49,
+  "total_works": 50,
   "updated_at": "2026-12-05T00:00:00Z",
   "works": [
     {
@@ -1062,6 +1062,36 @@
         "chapters": 17,
         "digitized_pages": 1092,
         "focus": "Aqidah, Kalam, Ta'wil, Tabaqat & Fatawa"
+      }
+    },
+    {
+      "id": "kamus-al-munawwir",
+      "name": "kamus-al-munawwir",
+      "title": "Maktabah Maftoohah — Kamus Al-Munawwir",
+      "title_ar": "قاموس المنوّر (عربي – إندونيسي / ملايوي)",
+      "author": "K.H. Ahmad Warson Munawwir (1934–2013 CE)",
+      "visibility": "public",
+      "status": "active",
+      "priority": 46,
+      "category": "lughah",
+      "collection": "kamus-arab-nusantara",
+      "description": "Zero-build, offline-first digital dictionary and RTL Evidence Flipbook for Kamus Al-Munawwir Arab–Indonesia Terlengkap (28 Hijaiyah letter sections, 1,595 digitized pages, diacritic-insensitive Arabic & Indonesian/Malay search).",
+      "github_url": "https://github.com/maktabah-maftoohah/kamus-al-munawwir",
+      "local_path": "../kamus-al-munawwir",
+      "live_url": "https://maktabah-maftoohah.github.io/kamus-al-munawwir/",
+      "features": [
+        "zero-build",
+        "pwa",
+        "dual-language",
+        "rtl-flipbook",
+        "hijaiyah-index",
+        "diacritic-insensitive-search",
+        "offline-first"
+      ],
+      "metrics": {
+        "letters": 28,
+        "digitized_pages": 1595,
+        "focus": "Arabic–Indonesian/Malay Lexicography & Root Index"
       }
     }
   ]

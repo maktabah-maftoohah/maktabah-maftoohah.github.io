@@ -196,6 +196,7 @@ function renderWorks() {
       if (selectedCategory === 'tafsir' && work.category !== 'tafsir') return false;
       if (selectedCategory === 'rijal' && work.category !== 'rijal') return false;
       if (selectedCategory === 'seerah' && work.category !== 'seerah') return false;
+      if (selectedCategory === 'lughah' && work.category !== 'lughah') return false;
     }
 
     // Search query match
