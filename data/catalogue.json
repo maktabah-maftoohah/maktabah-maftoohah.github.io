@@ -859,9 +859,13 @@
       "github_url": "https://github.com/maktabah-maftoohah/majma-al-zawaid-haythami",
       "local_path": "../majma-al-zawaid-haythami",
       "live_url": "https://maktabah-maftoohah.github.io/majma-al-zawaid-haythami/",
+      "features": ["zero-build", "pwa", "offline-first", "takhrij", "search", "deep-linking"],
       "metrics": {
         "volumes": 10,
-        "estimated_hadiths": 18700
+        "books": 45,
+        "total_hadiths": 18690,
+        "numbered_hadiths": 18689,
+        "estimated_hadiths": 18776
       }
     },
     {
